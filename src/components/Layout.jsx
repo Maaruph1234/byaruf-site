@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
-import Icon, { Mark, WhatsAppIcon } from './Icons.jsx'
+import Icon, { WhatsAppIcon } from './Icons.jsx'
 import Assistant from './Assistant.jsx'
 import { SITE, waLink } from '../data/site.js'
 import { SERVICES } from '../data/services.js'
@@ -46,7 +46,7 @@ export default function Layout() {
       <a className="skip" href="#main">Skip to content</a>
       <header className="hdr">
         <div className="in">
-          <Link className="brand" to="/" aria-label="ByAruf home"><Mark />ByAruf</Link>
+          <Link className="brand" to="/" aria-label="ByAruf home"><img src="/logo-dark.svg" alt="ByAruf" width="128" height="52" /></Link>
           <button className="burger" type="button" aria-expanded={menu} aria-controls="nav" aria-label={menu ? 'Close menu' : 'Open menu'} onClick={() => setMenu((m) => !m)}><Icon name={menu ? 'close' : 'menu'} /></button>
           <nav id="nav" className={'nav' + (menu ? ' open' : '')} aria-label="Main">
             {NAV.map(([to, label]) => <NavLink key={to} to={to} className={({ isActive }) => (isActive ? 'on' : '')}>{label}</NavLink>)}
@@ -61,7 +61,7 @@ export default function Layout() {
         <div className="wrap">
           <div className="cols">
             <div>
-              <Link className="brand" to="/"><Mark />ByAruf</Link>
+              <Link className="brand" to="/" aria-label="ByAruf home"><img src="/logo-dark.svg" alt="ByAruf" width="150" height="61" /></Link>
               <p style={{ maxWidth: '36ch' }}>Technology and digital solutions for businesses, startups and organisations. Based in Kubwa, Abuja.</p>
               <ul style={{ marginTop: 18 }}>
                 <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>

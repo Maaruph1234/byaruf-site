@@ -90,7 +90,7 @@ export const ROUTES = (() => {
   })
   r.push({
     path: '/work/', title: 'Our Work | Selected Projects and Portfolio | ByAruf',
-    description: 'Selected ByAruf projects: SpectraChain blockchain research, MHU Global fintech wallet, Evergreen Lifecare website and donor portal, MYK Global Trade and more, with technologies and GitHub links.',
+    description: 'Selected ByAruf projects with live previews: PavePro Materials, Voltix Global, MHU Global, Evergreen Lifecare, SpectraChain and more, with technologies, live links and GitHub code.',
     keywords: ['ByAruf portfolio', 'software projects Nigeria', 'web developer portfolio Abuja', 'blockchain projects Nigeria'],
     jsonld: [crumbs([['Work', '/work/']]), {
       '@context': 'https://schema.org', '@type': 'ItemList',
@@ -103,7 +103,7 @@ export const ROUTES = (() => {
     jsonld: [crumbs([['Work', '/work/'], [p.name, `/work/${p.slug}/`]]), {
       '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.name, about: p.kind, description: p.summary,
       creator: { '@id': ORG }, url: abs(`/work/${p.slug}/`), keywords: p.stack.join(', '),
-      sameAs: [p.repo, ...(p.live ? [p.live] : [])],
+      sameAs: [p.repo, p.live].filter(Boolean),
     }],
   })
   r.push({

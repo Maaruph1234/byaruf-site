@@ -70,7 +70,15 @@ const M = {
 }
 
 export default function ProjectCover({ p }) {
-  if (p.image) return <img src={p.image} alt={`${p.name} screenshot`} loading="lazy" width="1600" height="1000" />
+  if (p.image) {
+    const host = p.live ? p.live.replace(/^https?:\/\//, '') : `${p.name} preview`
+    return (
+      <div className="shotframe">
+        <div className="sbar" aria-hidden="true"><i /><i /><i /><span>{host}</span></div>
+        <img src={p.image} alt={`${p.name} website preview`} loading="lazy" width="1280" height="800" />
+      </div>
+    )
+  }
   const [a, b, c] = p.palette
   return (
     <svg viewBox="0 0 600 375" role="img" aria-label={`${p.name} cover illustration`} preserveAspectRatio="xMidYMid slice">

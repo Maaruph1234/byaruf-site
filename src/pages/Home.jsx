@@ -64,7 +64,7 @@ export default function Home() {
 
       <section className="sec">
         <div className="wrap">
-          <SectionHead kicker="Selected work" title="Real projects, honestly described.">From blockchain research to fintech and NGO platforms. Each project shows its real status and links to the code.</SectionHead>
+          <SectionHead kicker="Recent work" title="Real projects, live and in progress.">Previews of recent websites and platforms we have built, from engineering and construction companies to fintech and NGOs. Each one shows its real status.</SectionHead>
           <div className="work-feat">{featured.map((p) => <ProjectCard key={p.slug} p={p} />)}</div>
           <div style={{ marginTop: 36 }}><Link className="btn ghost" to="/work/">See all projects <Icon name="arrow" /></Link></div>
         </div>

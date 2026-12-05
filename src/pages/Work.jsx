@@ -10,7 +10,7 @@ import NotFound from './NotFound.jsx'
 export function Work() {
   return (
     <>
-      <PageHead crumbs={[['Work']]} title="Selected work" lede="A curated set of projects from our GitHub. Each one is labelled with its real status, whether it is live, in development, a client website, academic research or a learning project.">
+      <PageHead crumbs={[['Work']]} title="Selected work" lede="Recent and selected projects, with previews of the real thing. Each one is labelled with its real status: live, in development, client website, academic research or learning project.">
         <div className="acts" style={{ marginTop: 28 }}><a className="btn ghost" href={SITE.github} target="_blank" rel="noopener noreferrer"><Icon name="github" /> View GitHub profile</a></div>
       </PageHead>
       <section className="sec">
@@ -34,7 +34,7 @@ export function ProjectPage() {
         aside={<div className="pd-cover"><ProjectCover p={p} /></div>}>
         <div className="acts" style={{ marginTop: 28 }}>
           {p.live && <a className="btn signal" href={p.live} target="_blank" rel="noopener noreferrer">Visit live site <Icon name="external" /></a>}
-          <a className="btn ghost" href={p.repo} target="_blank" rel="noopener noreferrer"><Icon name="github" /> View code on GitHub</a>
+          {p.repo && <a className="btn ghost" href={p.repo} target="_blank" rel="noopener noreferrer"><Icon name="github" /> View code on GitHub</a>}
         </div>
       </PageHead>
 
@@ -54,7 +54,7 @@ export function ProjectPage() {
                 <div><span>Status</span><span><span className={'status ' + statusClass(p.status)}><i />{p.status}</span></span></div>
                 <div><span>Year</span><span>{p.year}</span></div>
                 <div><span>Services</span><span>{services.map((s, k) => <span key={s.slug}>{k ? ', ' : ''}<Link to={`/services/${s.slug}/`}>{s.name}</Link></span>)}</span></div>
-                <div><span>Code</span><span><a href={p.repo} target="_blank" rel="noopener noreferrer">{p.repo.replace('https://', '')}</a></span></div>
+                <div><span>Code</span><span>{p.repo ? <a href={p.repo} target="_blank" rel="noopener noreferrer">{p.repo.replace('https://', '')}</a> : 'Private client repository'}</span></div>
                 {p.live && <div><span>Live</span><span><a href={p.live} target="_blank" rel="noopener noreferrer">{p.live.replace(/^https?:\/\/(www\.)?/, '')}</a></span></div>}
               </div>
               <h3 style={{ fontSize: 18, margin: '24px 0 12px' }}>Technologies</h3>

@@ -1,19 +1,67 @@
 // Curated from github.com/Maaruph1234. Descriptions are based on each repository's README and code.
 // `status` is stated honestly: live, client website, in development, academic, learning project.
-// To show a real screenshot, add public/work/<slug>.webp (1600x1000) and set `image: '/work/<slug>.webp'`.
+// To show a real screenshot, add public/work/<slug>.webp (1280x800) and set `image: '/work/<slug>.webp'`.
 const GH = 'https://github.com/Maaruph1234/'
 
 export const PROJECTS = [
+  {
+    slug: 'pavepro',
+    name: 'PavePro Materials',
+    kind: 'Corporate website with AI assistant',
+    status: 'In development',
+    year: '2026',
+    featured: true,
+    services: ['website-development', 'ai-automation', 'branding'],
+    palette: ['#17191d', '#f0b81b', '#f5f1e8'],
+    motif: 'freight',
+    image: '/work/pavepro.webp',
+    summary: 'A multi-page website for a construction and quarry materials supplier in Kubwa, Abuja, with product pages, quote requests, social updates and an AI assistant.',
+    problem: 'A materials supplier selling asphalt, gravel, stone dust, sand and aggregates needed a professional presence that explains its products and turns visitors into quote requests.',
+    built: [
+      'Home, About, Products, Updates and Contact pages with React Router',
+      'Product catalogue for asphalt, gravel, stone dust, sand and aggregates',
+      'Quote and contact forms delivered through EmailJS',
+      'AI assistant served from a Vercel serverless function, with a local FAQ fallback',
+      'Animated crane (dotLottie), self-hosted fonts and editable content files',
+    ],
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion', 'EmailJS', 'Vercel Functions', 'dotLottie'],
+    note: 'Preview taken from the current build. The site is being prepared for launch at pavepro.com.ng.',
+    repo: GH + 'pavepro',
+  },
+  {
+    slug: 'voltix-global',
+    name: 'Voltix Global',
+    kind: 'Corporate website and outreach portal',
+    status: 'Live',
+    year: '2026',
+    featured: true,
+    services: ['website-development', 'software-development', 'cloud-it'],
+    palette: ['#0d2b4e', '#22b573', '#eaf4f0'],
+    motif: 'portal',
+    image: '/work/voltix-global.webp',
+    summary: 'A corporate website for a multidisciplinary engineering company, plus a private portal where commissioning agents log outreach and managers track performance.',
+    problem: 'An engineering services firm needed a credible public website and a simple way to manage its business development team without buying a CRM.',
+    built: [
+      'Public site with home, about, services and contact pages',
+      'Authenticated outreach portal for agents and managers',
+      'Performance charts and report exports to Excel and PDF',
+      'Supabase back end with role-based access',
+      'Pill navigation, motion and an animated crane illustration',
+    ],
+    stack: ['React', 'TypeScript', 'Vite', 'Supabase', 'Recharts', 'ExcelJS', 'jsPDF', 'Framer Motion'],
+    live: 'https://www.voltixglobal.com.ng',
+  },
   {
     slug: 'spectrachain',
     name: 'SpectraChain',
     kind: 'Blockchain research platform',
     status: 'Academic research project',
     year: '2026',
-    featured: true,
+    featured: false,
     services: ['blockchain-web3', 'cloud-it'],
     palette: ['#020c1b', '#37e2b5', '#7aa7ff'],
     motif: 'spectrum',
+    image: '/work/spectrachain.webp',
     summary: 'A blockchain framework for sharing radio spectrum between Nigerian telecom operators, with separate views for primary operators, secondary users and the regulator.',
     problem: 'Radio spectrum is scarce and much of it sits unused at any moment. Sharing it needs a record that operators and the regulator can all trust, without one party controlling it.',
     built: [
@@ -31,12 +79,13 @@ export const PROJECTS = [
     slug: 'mhu-global-wallet',
     name: 'MHU Global',
     kind: 'Fintech wallet web app',
-    status: 'In development',
+    status: 'Live',
     year: '2026',
     featured: true,
     services: ['software-development', 'mobile-app-development', 'cloud-it'],
     palette: ['#0b1120', '#3d5afe', '#e8ecff'],
     motif: 'wallet',
+    image: '/work/mhu-global-wallet.webp',
     summary: 'A digital wallet for airtime, data, TV, electricity, exam pins, peer-to-peer transfers and bank payouts, sharing one back end with a companion mobile app.',
     problem: 'Everyday payments in Nigeria are spread across many apps. MHU brings bills, top-ups and transfers into one wallet with a real bank account per user.',
     built: [
@@ -48,7 +97,8 @@ export const PROJECTS = [
       'Shared data model with the companion MHU mobile app',
     ],
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'Edge Functions', 'PostgreSQL', 'VTpass API', 'Xpress Wallet API'],
-    note: 'The repository is a working build with real integration code. It still needs production credentials and final checks before public launch.',
+    note: 'The public site is live at mhuglobal.com.',
+    live: 'https://www.mhuglobal.com',
     repo: GH + 'mhu',
   },
   {
@@ -61,6 +111,7 @@ export const PROJECTS = [
     services: ['website-development', 'software-development', 'ai-automation'],
     palette: ['#0a5226', '#16a34a', '#28496f'],
     motif: 'portal',
+    image: '/work/evergreen-lifecare.webp',
     summary: 'A multi-page website for a Nigerian humanitarian foundation, with programme applications, application status tracking, a donor portal, an admin panel and an FAQ assistant.',
     problem: 'A growing foundation needed to present its programmes, take applications and show donors how their money is used, without running separate tools for each.',
     built: [
@@ -101,7 +152,7 @@ export const PROJECTS = [
     kind: 'Logistics company website',
     status: 'Client website',
     year: '2026',
-    featured: true,
+    featured: false,
     services: ['website-development', 'ai-automation', 'branding'],
     palette: ['#00264d', '#2f80ed', '#eefbf2'],
     motif: 'freight',
@@ -198,5 +249,8 @@ export const PROJECTS = [
     repo: GH + 'SFEI',
   },
 ]
+
+const ORDER = ['pavepro', 'voltix-global', 'mhu-global-wallet', 'evergreen-lifecare', 'spectrachain', 'myk-global-trade', 'neighbourhood-homes', 'f2m-courier', 'foundry-fund-me', 'the-kitchen-hub', 'sfei']
+PROJECTS.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug))
 
 export const projectBySlug = (s) => PROJECTS.find((p) => p.slug === s)

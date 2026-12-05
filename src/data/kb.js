@@ -32,7 +32,7 @@ export const KB = [
   ...PROJECTS.map((p) => ({
     id: 'project-' + p.slug, title: `Portfolio project: ${p.name}`, url: `/work/${p.slug}/`,
     brief: `${p.name} (${p.kind}, ${p.status.toLowerCase()}): ${p.summary}`,
-    text: `${p.name}, ${p.kind}. Status: ${p.status}. ${p.summary} Problem: ${p.problem} What was built: ${list(p.built)}. Technologies: ${p.stack.join(', ')}. ${p.note || ''} GitHub: ${p.repo}.${p.live ? ' Live site: ' + p.live + '.' : ''}`,
+    text: `${p.name}, ${p.kind}. Status: ${p.status}. ${p.summary} Problem: ${p.problem} What was built: ${list(p.built)}. Technologies: ${p.stack.join(', ')}. ${p.note || ''} ${p.repo ? 'GitHub: ' + p.repo + '.' : 'Code is private (client project).'}${p.live ? ' Live site: ' + p.live + '.' : ''}`,
   })),
   {
     id: 'stack', title: 'Technology stack', url: '/#stack',
