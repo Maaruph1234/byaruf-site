@@ -38,7 +38,7 @@ export default function Home() {
               <Link className="btn ghost" to="/services/">Explore our services</Link>
             </div>
             <div className="meta">
-              <span><i />Engineer-led, based in Kubwa, Abuja</span>
+              <span><i />Engineer-led, based in Abuja, Federal Capital Territory</span>
               <span><i />Working with clients across Nigeria</span>
             </div>
           </div>

@@ -62,7 +62,7 @@ export default function Layout() {
           <div className="cols">
             <div>
               <Link className="brand" to="/" aria-label="ByAruf home"><img src="/logo-dark.svg" alt="ByAruf" width="150" height="61" /></Link>
-              <p style={{ maxWidth: '36ch' }}>Technology and digital solutions for businesses, startups and organisations. Based in Kubwa, Abuja.</p>
+              <p style={{ maxWidth: '36ch' }}>Technology and digital solutions for businesses, startups and organisations. Based in Abuja, Federal Capital Territory.</p>
               <ul style={{ marginTop: 18 }}>
                 <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
                 <li><a href={`tel:${SITE.phoneTel}`}>{SITE.phone}</a></li>
@@ -83,7 +83,7 @@ export default function Layout() {
             </ul></div>
           </div>
           <div className="base">
-            <span>© 2026 ByAruf. Kubwa, Abuja, Federal Capital Territory, Nigeria.</span>
+            <span>© 2026 ByAruf. Abuja, Federal Capital Territory, Nigeria.</span>
             <span>Software, web, mobile, AI, cloud, blockchain and branding.</span>
           </div>
         </div>

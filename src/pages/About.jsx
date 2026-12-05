@@ -13,10 +13,18 @@ const DIFF = [
 export default function About() {
   return (
     <>
-      <PageHead crumbs={[['About']]} title="About ByAruf" lede="ByAruf is a technology and digital solutions company based in Kubwa, Abuja. We give businesses, startups, entrepreneurs and organisations the digital infrastructure they need to grow: software, websites, apps, automation, cloud, blockchain and brand." />
+      <PageHead crumbs={[['About']]} title="About ByAruf" lede="ByAruf is a technology and digital solutions company based in Abuja, Federal Capital Territory. We give businesses, startups, entrepreneurs and organisations the digital infrastructure they need to grow: software, websites, apps, automation, cloud, blockchain and brand." />
 
-      <section className="sec">
-        <div className="wrap two">
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <figure className="banner-fig">
+            <picture>
+              <source media="(max-width: 700px)" srcSet="/about-banner-768.webp" />
+              <img src="/about-banner.webp" alt="by Aruf: Blockchain, Cloud, Telecoms. A telecom tower at sunset over the city." width="1536" height="1024" loading="lazy" />
+            </picture>
+          </figure>
+        </div>
+        <div className="wrap two" style={{ marginTop: 'clamp(56px,7vw,96px)' }}>
           <div>
             <div className="kicker">Our mission</div>
             <h2>Help businesses turn ideas into working digital products.</h2>
@@ -52,7 +60,7 @@ export default function About() {
             <li><span>Blockchain</span><span>Solidity-certified developer</span></li>
             <li><span>Operations</span><span>Former COO, dGlobalIT</span></li>
             <li><span>Research</span><span>SpectraChain, paper accepted to IEEE NIGERCON 2026</span></li>
-            <li><span>Based in</span><span>Kubwa, Abuja, Federal Capital Territory</span></li>
+            <li><span>Based in</span><span>Abuja, Federal Capital Territory</span></li>
           </ul>
         </div>
       </section>

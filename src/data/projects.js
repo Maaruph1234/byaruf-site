@@ -15,7 +15,7 @@ export const PROJECTS = [
     palette: ['#17191d', '#f0b81b', '#f5f1e8'],
     motif: 'freight',
     image: '/work/pavepro.webp',
-    summary: 'A multi-page website for a construction and quarry materials supplier in Kubwa, Abuja, with product pages, quote requests, social updates and an AI assistant.',
+    summary: 'A multi-page website for a construction and quarry materials supplier in Abuja, with product pages, quote requests, social updates and an AI assistant.',
     problem: 'A materials supplier selling asphalt, gravel, stone dust, sand and aggregates needed a professional presence that explains its products and turns visitors into quote requests.',
     built: [
       'Home, About, Products, Updates and Contact pages with React Router',

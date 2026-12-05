@@ -40,7 +40,7 @@ export const KB = [
   },
   {
     id: 'areas', title: 'Areas served', url: '/areas-we-serve/',
-    text: `Based in Kubwa, Abuja. Serves all of Abuja and the FCT, including ${AREAS.join(', ')}, the rest of Nigeria, and clients abroad.`,
+    text: `Based in Abuja, Federal Capital Territory. Serves all of Abuja and the FCT, including ${AREAS.join(', ')}, the rest of Nigeria, and clients abroad.`,
   },
   ...FAQ.map((f, i) => ({ id: 'faq-' + i, title: `FAQ: ${f.q}`, url: '/faq/', brief: f.a, text: `${f.q} ${f.a}`, keys: f.k })),
 ]

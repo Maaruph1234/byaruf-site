@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icon from './Icons.jsx'
 import ProjectCover from './ProjectCover.jsx'
@@ -71,26 +71,32 @@ export function ServiceExplorer() {
     setI(n)
     document.getElementById(`tab-${SERVICES[n].slug}`)?.focus()
   }
+  const body = (x, cls, id) => (
+    <div className={cls} id={id}>
+      <h3>{x.name}</h3>
+      <p>{x.intro}</p>
+      <ul className="offer-list">{x.offers.slice(0, 6).map((o) => <li key={o[0]}><Icon name="check" />{o[0]}</li>)}</ul>
+      <div className="foot">
+        <span className="small mute">For {[x.who[0], x.who[1]].filter(Boolean).map(lc).join(' and ')}</span>
+        <Link className="tlink" to={`/services/${x.slug}/`}>Explore {x.name} <Icon name="arrow" /></Link>
+      </div>
+    </div>
+  )
   return (
     <div className="explorer">
-      <div className="tabs" role="tablist" aria-label="Services" aria-orientation="vertical" onKeyDown={onKey}>
+      <div className="tabs" aria-label="Services" onKeyDown={onKey}>
         {SERVICES.map((x, k) => (
-          <button key={x.slug} id={`tab-${x.slug}`} role="tab" type="button" aria-selected={k === i} aria-controls="svc-panel" tabIndex={k === i ? 0 : -1} className="tab" onClick={() => setI(k)}>
-            <span className="ic"><Icon name={x.icon} /></span>
-            <span><strong>{x.name}</strong></span>
-            <Icon name="arrow" className="chev" />
-          </button>
+          <Fragment key={x.slug}>
+            <button id={`tab-${x.slug}`} type="button" aria-selected={k === i} aria-expanded={k === i} aria-controls={`svc-${x.slug}`} className="tab" onClick={(e) => { const el = e.currentTarget; setI(k); requestAnimationFrame(() => { if (el.getBoundingClientRect().top < 76) el.scrollIntoView({ block: 'start', behavior: 'smooth' }) }) }}>
+              <span className="ic"><Icon name={x.icon} /></span>
+              <span><strong>{x.name}</strong></span>
+              <Icon name="arrow" className="chev" />
+            </button>
+            {k === i && body(x, 'panel panel-in', `svc-${x.slug}`)}
+          </Fragment>
         ))}
       </div>
-      <div className="panel" id="svc-panel" role="tabpanel" aria-labelledby={`tab-${s.slug}`}>
-        <h3>{s.name}</h3>
-        <p>{s.intro}</p>
-        <ul className="offer-list">{s.offers.slice(0, 6).map((o) => <li key={o[0]}><Icon name="check" />{o[0]}</li>)}</ul>
-        <div className="foot">
-          <span className="small mute">For {[s.who[0], s.who[1]].filter(Boolean).map(lc).join(' and ')}</span>
-          <Link className="tlink" to={`/services/${s.slug}/`}>Explore {s.name} <Icon name="arrow" /></Link>
-        </div>
-      </div>
+      {body(s, 'panel side', undefined)}
     </div>
   )
 }
@@ -115,7 +121,7 @@ export function CTA({ title = 'Have an idea? Let us build it properly.', text = 
           <a href={`mailto:${SITE.email}`}><Icon name="mail" />{SITE.email}</a>
           <a href={`tel:${SITE.phoneTel}`}><Icon name="call" />{SITE.phone}</a>
           <a href={waLink('Hello ByAruf, I would like to discuss a project.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" />WhatsApp {SITE.phone}</a>
-          <span style={{ display: 'inline-flex', gap: 10, alignItems: 'center', color: 'var(--mute-inv)' }}><Icon name="pin" width="18" height="18" style={{ color: 'var(--signal-hi)' }} />Kubwa, Abuja, FCT</span>
+          <span style={{ display: 'inline-flex', gap: 10, alignItems: 'center', color: 'var(--mute-inv)' }}><Icon name="pin" width="18" height="18" style={{ color: 'var(--signal-hi)' }} />Abuja, Federal Capital Territory</span>
         </div>
       </div>
     </section>

@@ -122,7 +122,6 @@ section{position:relative}
 @media(max-width:820px){.shead{grid-template-columns:1fr}}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--signal-d);margin-bottom:18px}
 :is(.dark,.hero,.phead,.cta) .kicker{color:var(--signal-hi)}
-.kicker::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
 
 /* service explorer */
 .explorer{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white);overflow:hidden}
@@ -401,3 +400,24 @@ a.card:hover{border-color:var(--text);transform:translateY(-2px)}
 .pd-cover .shotframe .sbar span{background:rgba(255,255,255,.08);color:var(--mute-inv)}
 .pd-cover .shotframe{background:#1a2d26}
 .proj .cover .shotframe img,.pd-cover .shotframe img{height:auto}
+
+/* about banner */
+.banner-fig{margin:0;margin-top:calc(-1 * clamp(28px,4vw,56px));position:relative;z-index:1}
+.banner-fig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-lg);border:1px solid var(--line);box-shadow:0 30px 70px rgba(6,22,17,.25)}
+.banner-fig figcaption{margin-top:14px;font-size:14px;color:var(--mute)}
+@media(min-width:901px){.banner-fig img{aspect-ratio:21/9;object-position:center 40%}}
+/* services explorer: stacked list with inline panel on mobile */
+.panel-in{display:none}
+@media(max-width:900px){
+  .explorer{display:block}
+  .tabs{flex-direction:column;overflow:visible;border-bottom:0;scroll-snap-type:none}
+  .tab{grid-template-columns:36px minmax(0,1fr) 18px;border-right:0;border-bottom:1px solid var(--line);padding:16px 18px}
+  .tab .ic{width:36px;height:36px}
+  .tab .chev{display:block;opacity:.5;transform:rotate(90deg);transition:transform .25s var(--ease)}
+  .tab[aria-expanded=true] .chev{opacity:1;transform:rotate(-90deg)}
+  .panel.side{display:none}
+  .panel-in{display:flex;padding:22px 18px 26px;border-bottom:1px solid var(--line);background:var(--white)}
+  .panel-in:last-child{border-bottom:0}
+  .panel-in h3{display:none}
+}
+@media(max-width:900px){.tab{scroll-margin-top:84px}}

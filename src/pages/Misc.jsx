@@ -31,7 +31,7 @@ export function Faq() {
 export function Areas() {
   return (
     <>
-      <PageHead crumbs={[['Areas we serve']]} title="Software, website and app developer in Abuja" lede="ByAruf is based in Kubwa, Bwari Area Council, and works with businesses, schools, NGOs and organisations across the Federal Capital Territory and the rest of Nigeria." />
+      <PageHead crumbs={[['Areas we serve']]} title="Software, website and app developer in Abuja" lede="ByAruf is based in Abuja, Federal Capital Territory, and works with businesses, schools, NGOs and organisations across the Federal Capital Territory and the rest of Nigeria." />
       <section className="sec">
         <div className="wrap two">
           <div><div className="kicker">Across Abuja</div><h2>Districts and neighbourhoods</h2><p className="mute" style={{ marginTop: 16 }}>Websites, software, mobile apps, AI automation, cloud, blockchain and branding for businesses in:</p></div>

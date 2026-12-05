@@ -6,7 +6,7 @@ export const SITE = {
   phone: '+234 906 525 4589',
   phoneTel: '+2349065254589',
   whatsapp: '2349065254589',
-  location: 'Kubwa, Abuja, Federal Capital Territory, Nigeria',
+  location: 'Abuja, Federal Capital Territory, Nigeria',
   github: 'https://github.com/Maaruph1234',
   geo: { lat: 9.1555, lng: 7.3226 },
 }

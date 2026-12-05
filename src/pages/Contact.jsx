@@ -10,7 +10,7 @@ const Side = () => (
     <a href={`tel:${SITE.phoneTel}`}><span className="ic"><Icon name="call" /></span><span><small>Phone</small><strong>{SITE.phone}</strong></span></a>
     <a href={waLink('Hello ByAruf, I would like to discuss a project.')} target="_blank" rel="noopener noreferrer"><span className="ic"><WhatsAppIcon width="20" /></span><span><small>WhatsApp</small><strong>{SITE.phone}</strong></span></a>
     <a href="#chat" onClick={(e) => { e.preventDefault(); openAssistant() }}><span className="ic"><Icon name="chat" /></span><span><small>AI assistant</small><strong>Ask a question now</strong></span></a>
-    <div style={{ display: 'flex', gap: 14, alignItems: 'center', padding: '18px 0' }}><span className="ic" style={{ width: 44, height: 44, borderRadius: 12, background: 'var(--ink)', color: 'var(--signal-hi)', display: 'grid', placeItems: 'center' }}><Icon name="pin" width="20" /></span><span><small className="mute" style={{ display: 'block', fontSize: 14 }}>Location</small><strong style={{ fontWeight: 600 }}>Kubwa, Abuja, FCT, Nigeria</strong></span></div>
+    <div style={{ display: 'flex', gap: 14, alignItems: 'center', padding: '18px 0' }}><span className="ic" style={{ width: 44, height: 44, borderRadius: 12, background: 'var(--ink)', color: 'var(--signal-hi)', display: 'grid', placeItems: 'center' }}><Icon name="pin" width="20" /></span><span><small className="mute" style={{ display: 'block', fontSize: 14 }}>Location</small><strong style={{ fontWeight: 600 }}>Abuja, Federal Capital Territory, Nigeria</strong></span></div>
   </div>
 )
 

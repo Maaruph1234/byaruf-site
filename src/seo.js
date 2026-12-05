@@ -21,7 +21,7 @@ const organization = {
   telephone: SITE.phoneTel,
   founder: { '@type': 'Person', name: SITE.founder },
   sameAs: [SITE.github],
-  address: { '@type': 'PostalAddress', addressLocality: 'Kubwa, Abuja', addressRegion: 'Federal Capital Territory', addressCountry: 'NG' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Abuja', addressRegion: 'Federal Capital Territory', addressCountry: 'NG' },
   geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
   areaServed: [{ '@type': 'City', name: 'Abuja' }, { '@type': 'AdministrativeArea', name: 'Federal Capital Territory' }, { '@type': 'Country', name: 'Nigeria' }],
   contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', email: SITE.email, telephone: SITE.phoneTel, areaServed: 'NG', availableLanguage: ['English'] }],
@@ -50,8 +50,8 @@ export const ROUTES = (() => {
   })
   r.push({
     path: '/about/', title: 'About ByAruf | Technology and Digital Solutions Company, Abuja',
-    description: "ByAruf's mission, vision and approach. A technology and digital solutions company in Kubwa, Abuja founded by Ma'aruf Yusuf, telecoms engineer, AWS certified and Solidity-certified developer.",
-    keywords: ['about ByAruf', "Ma'aruf Yusuf", 'technology company Abuja', 'digital solutions company Nigeria', 'software company Kubwa'],
+    description: "ByAruf's mission, vision and approach. A technology and digital solutions company in Abuja, Federal Capital Territory, founded by Ma'aruf Yusuf, telecoms engineer, AWS certified and Solidity-certified developer.",
+    keywords: ['about ByAruf', "Ma'aruf Yusuf", 'technology company Abuja', 'digital solutions company Nigeria', 'software company FCT'],
     jsonld: [crumbs([['About', '/about/']]), organization, {
       '@context': 'https://schema.org', '@type': 'Person', name: SITE.founder, alternateName: ['Aruf', 'Maaruf Yusuf'], url: abs('/about/'),
       jobTitle: 'Founder', worksFor: { '@id': ORG }, alumniOf: { '@type': 'CollegeOrUniversity', name: 'Air Force Institute of Technology, Kaduna' },
@@ -114,7 +114,7 @@ export const ROUTES = (() => {
   })
   r.push({
     path: '/contact/', title: 'Contact ByAruf | Email, Phone and WhatsApp | Abuja, FCT',
-    description: 'Contact ByAruf in Kubwa, Abuja. Email bookings@byaruf.xyz, call or WhatsApp +234 906 525 4589, or send a message through the website.',
+    description: 'Contact ByAruf in Abuja, Federal Capital Territory. Email bookings@byaruf.xyz, call or WhatsApp +234 906 525 4589, or send a message through the website.',
     keywords: ['contact ByAruf', 'hire developer Abuja', 'software company contact Abuja', 'ByAruf WhatsApp'],
     jsonld: [crumbs([['Contact', '/contact/']]), organization],
   })
@@ -157,7 +157,7 @@ export function headHtml(route) {
     !route.noindex && `<link rel="alternate" hreflang="en-ng" href="${url}">`,
     !route.noindex && `<link rel="alternate" hreflang="x-default" href="${url}">`,
     `<meta name="geo.region" content="NG-FC">`,
-    `<meta name="geo.placename" content="Kubwa, Abuja">`,
+    `<meta name="geo.placename" content="Abuja, Federal Capital Territory">`,
     `<meta name="geo.position" content="${SITE.geo.lat};${SITE.geo.lng}">`,
     `<meta property="og:type" content="website">`,
     `<meta property="og:site_name" content="ByAruf">`,
