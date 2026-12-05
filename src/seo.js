@@ -90,7 +90,7 @@ export const ROUTES = (() => {
   })
   r.push({
     path: '/work/', title: 'Our Work | Selected Projects and Portfolio | ByAruf',
-    description: 'Selected ByAruf projects with live previews: PavePro Materials, Voltix Global, MHU Global, Evergreen Lifecare, SpectraChain and more, with technologies, live links and GitHub code.',
+    description: 'Selected ByAruf projects with live previews: PavePro Materials, Voltix Global, MHU Global, Evergreen Lifecare, SpectraChain and more, with technologies and live links.',
     keywords: ['ByAruf portfolio', 'software projects Nigeria', 'web developer portfolio Abuja', 'blockchain projects Nigeria'],
     jsonld: [crumbs([['Work', '/work/']]), {
       '@context': 'https://schema.org', '@type': 'ItemList',

@@ -40,6 +40,36 @@
       "source": "/services/cloud-and-aws/",
       "destination": "/services/cloud-it/",
       "permanent": true
+    },
+    {
+      "source": "/work/f2m-courier/",
+      "destination": "/work/",
+      "permanent": false
+    },
+    {
+      "source": "/work/myk-global-trade/",
+      "destination": "/work/",
+      "permanent": false
+    },
+    {
+      "source": "/work/neighbourhood-homes/",
+      "destination": "/work/",
+      "permanent": false
+    },
+    {
+      "source": "/work/foundry-fund-me/",
+      "destination": "/work/",
+      "permanent": false
+    },
+    {
+      "source": "/work/the-kitchen-hub/",
+      "destination": "/work/",
+      "permanent": false
+    },
+    {
+      "source": "/work/sfei/",
+      "destination": "/work/",
+      "permanent": false
     }
   ],
   "headers": [

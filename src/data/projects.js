@@ -3,7 +3,7 @@
 // To show a real screenshot, add public/work/<slug>.webp (1280x800) and set `image: '/work/<slug>.webp'`.
 const GH = 'https://github.com/Maaruph1234/'
 
-export const PROJECTS = [
+const ALL = [
   {
     slug: 'pavepro',
     name: 'PavePro Materials',
@@ -251,6 +251,10 @@ export const PROJECTS = [
 ]
 
 const ORDER = ['pavepro', 'voltix-global', 'mhu-global-wallet', 'evergreen-lifecare', 'spectrachain', 'myk-global-trade', 'neighbourhood-homes', 'f2m-courier', 'foundry-fund-me', 'the-kitchen-hub', 'sfei']
-PROJECTS.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug))
+ALL.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug))
+
+// Only projects with a real preview are shown on the site.
+export const PROJECTS = ALL.filter((p) => p.image)
+export const HIDDEN_PROJECTS = ALL.filter((p) => !p.image).map((p) => p.slug)
 
 export const projectBySlug = (s) => PROJECTS.find((p) => p.slug === s)
