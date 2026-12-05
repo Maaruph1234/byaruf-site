@@ -43,10 +43,13 @@ export const BASE_KEYWORDS = [
 
 // Technologies actually used in ByAruf's repositories and projects.
 export const STACK = [
-  { layer: 'Web and front end', items: ['React', 'Next.js', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Radix UI'] },
-  { layer: 'Mobile', items: ['React Native', 'Expo'] },
-  { layer: 'Back end and data', items: ['Node.js', 'Express', 'Supabase', 'PostgreSQL', 'Edge Functions', 'REST APIs', 'Web Push'] },
-  { layer: 'Cloud and delivery', items: ['AWS', 'Vercel', 'Railway', 'GitHub'] },
-  { layer: 'Blockchain', items: ['Solidity', 'Foundry', 'Hardhat', 'Ethers.js', 'Chainlink'] },
-  { layer: 'AI and automation', items: ['LLM APIs', 'Retrieval grounding', 'Tool calling', 'Chatbots', 'Workflow automation'] },
+  { layer: 'Languages', items: ['TypeScript', 'JavaScript', 'Solidity', 'SQL', 'HTML', 'CSS'] },
+  { layer: 'Web and front end', items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'shadcn/ui', 'Radix UI', 'React Router', 'React Hook Form', 'Zod'] },
+  { layer: 'Design and motion', items: ['Framer Motion', 'GSAP', 'Lottie', 'Recharts', 'Responsive UI', 'Dark and light themes'] },
+  { layer: 'Mobile', items: ['React Native', 'Expo', 'Android', 'iOS', 'Web Push', 'Progressive web apps'] },
+  { layer: 'Back end and data', items: ['Node.js', 'Express', 'Supabase', 'PostgreSQL', 'Row Level Security', 'Edge Functions', 'REST APIs', 'JWT auth'] },
+  { layer: 'Cloud and DevOps', items: ['AWS', 'Vercel', 'Serverless functions', 'Railway', 'Git', 'GitHub', 'Custom domains and DNS'] },
+  { layer: 'Blockchain and Web3', items: ['Solidity', 'Foundry', 'Hardhat', 'Ethers.js', 'Chainlink', 'EVM networks', 'Smart contract testing'] },
+  { layer: 'AI and automation', items: ['Claude API', 'LLM APIs', 'Retrieval grounding', 'Tool calling', 'AI chatbots', 'Workflow automation'] },
+  { layer: 'Integrations and reporting', items: ['VTpass', 'Xpress Wallet', 'Termii SMS', 'Resend', 'EmailJS', 'jsPDF', 'ExcelJS', 'SheetJS', 'Word export'] },
 ]
