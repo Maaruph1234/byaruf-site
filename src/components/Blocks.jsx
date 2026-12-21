@@ -121,7 +121,7 @@ export function CTA({ title = 'Have an idea? Let us build it properly.', text = 
           <a href={`mailto:${SITE.email}`}><Icon name="mail" />{SITE.email}</a>
           <a href={`tel:${SITE.phoneTel}`}><Icon name="call" />{SITE.phone}</a>
           <a href={waLink('Hello ByAruf, I would like to discuss a project.')} target="_blank" rel="noopener noreferrer"><Icon name="chat" />WhatsApp {SITE.phone}</a>
-          <span style={{ display: 'inline-flex', gap: 10, alignItems: 'center', color: 'var(--mute-inv)' }}><Icon name="pin" width="18" height="18" style={{ color: 'var(--signal-hi)' }} />Abuja, Federal Capital Territory</span>
+          <span style={{ display: 'inline-flex', gap: 10, alignItems: 'center', color: 'var(--mute-inv)' }}><Icon name="pin" width="18" height="18" style={{ color: 'var(--signal-hi)' }} />Abuja, Nigeria</span>
         </div>
       </div>
     </section>

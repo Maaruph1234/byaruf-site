@@ -13,7 +13,7 @@ const DIFF = [
 export default function About() {
   return (
     <>
-      <PageHead crumbs={[['About']]} title="About ByAruf" lede="ByAruf is a technology and digital solutions company based in Abuja, Federal Capital Territory. We give businesses, startups, entrepreneurs and organisations the digital infrastructure they need to grow: software, websites, apps, automation, cloud, blockchain and brand." />
+      <PageHead crumbs={[['About']]} title="About ByAruf" lede="ByAruf is a technology and digital solutions company based in Abuja, Nigeria. We give businesses, startups, entrepreneurs and organisations the digital infrastructure they need to grow: software, websites, apps, automation, cloud, blockchain and brand." />
 
       <section className="sec" style={{ paddingTop: 0 }}>
         <div className="wrap">
@@ -60,7 +60,7 @@ export default function About() {
             <li><span>Blockchain</span><span>Solidity-certified developer</span></li>
             <li><span>Operations</span><span>Former COO, dGlobalIT</span></li>
             <li><span>Research</span><span>SpectraChain, paper accepted to IEEE NIGERCON 2026</span></li>
-            <li><span>Based in</span><span>Abuja, Federal Capital Territory</span></li>
+            <li><span>Based in</span><span>Abuja, Nigeria</span></li>
           </ul>
         </div>
       </section>

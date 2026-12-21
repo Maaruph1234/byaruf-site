@@ -41,7 +41,7 @@ export const SERVICES = [
     projects: ['pavepro', 'voltix-global', 'evergreen-lifecare', 'mhu-global-wallet', 'myk-global-trade', 'neighbourhood-homes'],
     seoTitle: 'Website Design and Development Company in Abuja, Nigeria',
     seoDescription: 'Corporate websites, e-commerce, web apps, booking platforms and customer portals designed and built in Abuja, FCT. Fast, mobile-friendly and set up for Google search.',
-    keywords: ['website design Abuja', 'web developer Abuja', 'website developer Nigeria', 'ecommerce website Abuja', 'web design company Abuja', 'website designer Kubwa', 'website designer Wuse', 'website designer Gwarinpa'],
+    keywords: ['website design Abuja', 'web developer Abuja', 'website developer Nigeria', 'ecommerce website Abuja', 'web design company Abuja', 'website designer Wuse', 'website designer Gwarinpa'],
   },
   {
     slug: 'mobile-app-development',

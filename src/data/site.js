@@ -6,7 +6,7 @@ export const SITE = {
   phone: '+234 906 525 4589',
   phoneTel: '+2349065254589',
   whatsapp: '2349065254589',
-  location: 'Abuja, Federal Capital Territory, Nigeria',
+  location: 'Abuja, Nigeria',
   github: 'https://github.com/Maaruph1234',
   geo: { lat: 9.1555, lng: 7.3226 },
 }
@@ -18,7 +18,7 @@ export const POSITIONING = 'ByAruf is a technology and digital solutions company
 
 // Places in Abuja and the FCT that people search with. Used in copy, keywords and schema.
 export const AREAS = [
-  'Kubwa', 'Bwari', 'Dutse', 'Gwarinpa', 'Wuse', 'Wuse 2', 'Maitama', 'Asokoro', 'Garki',
+  'Bwari', 'Dutse', 'Gwarinpa', 'Wuse', 'Wuse 2', 'Maitama', 'Asokoro', 'Garki',
   'Central Business District', 'Jabi', 'Utako', 'Life Camp', 'Katampe', 'Jahi', 'Mabushi',
   'Lugbe', 'Lokogoma', 'Galadimawa', 'Apo', 'Gudu', 'Durumi', 'Karu', 'Nyanya', 'Kado',
   'Wuye', 'Idu', 'Gwagwalada', 'Kuje', 'Kwali', 'Abaji', 'Airport Road', 'Mpape', 'Dawaki',
@@ -38,7 +38,7 @@ export const BASE_KEYWORDS = [
   'web developer Abuja', 'website design Abuja', 'mobile app developer Abuja', 'app development company Abuja',
   'software development company Nigeria', 'digital solutions company Nigeria', 'custom software Abuja',
   'AI automation Abuja', 'blockchain developer Abuja', 'tech company Federal Capital Territory',
-  'web developer Kubwa', 'ByAruf', "Ma'aruf Yusuf",
+  'ByAruf', "Ma'aruf Yusuf",
 ]
 
 // Technologies actually used in ByAruf's repositories and projects.

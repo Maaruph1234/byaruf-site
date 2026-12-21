@@ -107,7 +107,7 @@ export const SOLUTIONS = [
       ['Customer app', 'Customers book pickups, enter drop-off details, see the price before they confirm and pay.'],
       ['Rider app', 'Riders receive jobs, accept them, update status and capture proof of delivery.'],
       ['Live tracking', 'Customers and admins follow each delivery from pickup to drop-off.'],
-      ['Pricing rules', 'Set prices by distance, zone, parcel size or flat rates for areas like Wuse, Kubwa or Lugbe.'],
+      ['Pricing rules', 'Set prices by distance, zone, parcel size or flat rates for areas like Wuse, Gwarinpa or Lugbe.'],
       ['Payments and earnings', 'Track payments, cash on delivery and rider earnings in one place.'],
       ['Admin dashboard', 'Assign jobs, manage riders, view all deliveries and handle complaints.'],
       ['Notifications', 'Customers get updates at each stage of the delivery.'],
